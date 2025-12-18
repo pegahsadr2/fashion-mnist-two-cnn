@@ -2,4 +2,9 @@ cnn_env/
 __pycache__/
 *.pyc
 *.h5
+ensemble/
+evaluation/
+models/
+train/
+utils/
 
